@@ -1,0 +1,23 @@
+﻿<UserControl x:Class="Obyvv2123.Pages.TovarNew"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:Obyvv2123.Pages"
+             mc:Ignorable="d" >
+    <Grid Height="220" MinWidth="600">
+        <Image x:Name="Image" Margin="10" Source="/Images/picture.png" HorizontalAlignment="Left" Width="180" />
+        <StackPanel Margin="200,10,100,10" HorizontalAlignment="Left"  VerticalAlignment="Center">
+            <TextBlock Text="123" x:Name="tbName"/>
+            <TextBlock x:Name="tbEt"/>
+            <TextBlock x:Name="tbPrice"/>
+            <TextBlock x:Name="tbProvider"/>
+            <TextBlock x:Name="tbCategory"/>
+            <TextBlock x:Name="tbOpisanie"/>
+            <TextBlock x:Name="tbAmount"/>
+        </StackPanel>
+        <Grid Margin="10">
+            <TextBlock x:Name="Description" Text="сКИДКА" FontSize="14" HorizontalAlignment="Right" VerticalAlignment="Center"/>
+        </Grid>
+    </Grid>
+</UserControl>
